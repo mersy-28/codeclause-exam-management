@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build files
+/client/build
+/client/dist
+/dist
+
+# Testing
+/coverage
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Optional: MongoDB data directory (if using local MongoDB)
+/data/db
+
+# Uploads directory (but keep the directory itself)
+/server/uploads/*
+!/server/uploads/.gitkeep
+
+# Generated PDFs for hall tickets
+/server/pdfs/*
+!/server/pdfs/.gitkeep
